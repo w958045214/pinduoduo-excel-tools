@@ -1,0 +1,17 @@
+# 拼多多登录cookies配置文件
+# 使用说明：
+# 1. 登录拼多多网页版 (mobile.yangkeduo.com)
+# 2. 打开浏览器开发者工具(F12)
+# 3. 在Network标签页中找到任意请求
+# 4. 复制请求头中的Cookie值，粘贴到下面
+# 5. 注意：以#开头的行会被当作注释忽略
+# 6. 如果cookies失效，重新获取并替换下面的内容
+
+# 重要提示：
+# - Cookies有有效期限制，通常几小时到几天会失效
+# - 如果程序提示cookies失效，请重新获取
+# - 频繁访问可能触发安全机制，建议适当增加请求间隔
+# - 不要在多个地方同时使用同一账号，可能导致session冲突
+
+# 请将您的cookies粘贴到下面这行，替换示例内容：
+api_uid=CiTt9WdH68ExVQCWBmEVAg==; _nano_fp=XpmqX5mjn5EynqdxnT_0a6b13qtaRXFezFBrirw~; jrpl=LQiOMfKHH8qPKDiUomza7HwXcGEgHCFn; njrpl=LQiOMfKHH8qPKDiUomza7HwXcGEgHCFn; dilx=1eC1DYy3RrxUgfMJ7RFKX; webp=1; HMACCOUNT=1926E2E28AB33336; Hm_lvt_55b6f6890a6937842cef785d95ea99d7=1753757099; Hm_lvt_ed0a6497a1fdcdb3cdca291a7692408d=1753757099; Hm_lvt_04ae0b09de3ba69ffa33ea12eb977178=1753757099; Hm_lpvt_55b6f6890a6937842cef785d95ea99d7=1756018565; Hm_lpvt_04ae0b09de3ba69ffa33ea12eb977178=1756018565; Hm_lpvt_ed0a6497a1fdcdb3cdca291a7692408d=1756018565; PDDAccessToken=A3V7BEWKENLHQRQCKNGFWECEZWLMX2S4YGFHKH6J3FSUR2NOSQBQ1228c02; pdd_user_id=5724839564; pdd_user_uin=LS7QIOUIQKZZYQNFJFWUSIK73Q_GEXDA; pdd_vds=gaLjNMGqESEkPZGkbgaVPKLViKOkIXLMPWoKozEkoKEWazyFbJmVmVbWIkaS
